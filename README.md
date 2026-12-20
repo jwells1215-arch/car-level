@@ -18,6 +18,10 @@ how many.
 Profiles keep a camp level, levellers and car figures each. Settings > Share sends a code with the
 profiles and levellers (not camp levels) to another phone.
 
+Checklists and trip notes (Settings > Checklists and trip notes): tick lists for packing and driving off, trip notes,
+export as text. Share one list with another phone as a link or QR code. QR codes: `qrcode.js` by Kazuhiko Arase, MIT
+(`LICENSE-qrcode.txt`).
+
 Read-only advice on a screen. Check with a spirit level before you rely on it.
 
 Maths check: `node test_level_core.js`. Fonts: Doto and Space Grotesk, SIL Open Font Licence (see `fonts/`).
