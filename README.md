@@ -27,3 +27,6 @@ Read-only advice on a screen. Check with a spirit level before you rely on it.
 Maths check: `node test_level_core.js`. Fonts: Doto and Space Grotesk, SIL Open Font Licence (see `fonts/`).
 
 Built from the same source as the Prado app (both published together).
+
+Tyre pressures (Settings > Tyre pressures): an air-down guide from your own road pressures, with a 4 psi check. Starting
+points from Cooper Tires, 4X4 Australia, Unsealed 4X4 and Tyrepower guides, for light truck tyres. Read-only advice.
